@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AspireFluentDemo_DB.ApiService/AspireFluentDemo_DB.ApiService.csproj" />
+  <Project Path="AspireFluentDemo_DB.AppHost/AspireFluentDemo_DB.AppHost.csproj" />
+  <Project Path="AspireFluentDemo_DB.ServiceDefaults/AspireFluentDemo_DB.ServiceDefaults.csproj" />
+  <Project Path="AspireFluentDemo_DB.Tests/AspireFluentDemo_DB.Tests.csproj" />
+  <Project Path="AspireFluentDemo_DB.Web/AspireFluentDemo_DB.Web.csproj" />
+</Solution>
